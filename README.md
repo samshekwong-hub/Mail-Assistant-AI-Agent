@@ -11,6 +11,6 @@ Change the **IMAP_HOST**, **IMAP_USER** and **IMAP_PASSWORD** to yours in **.env
 Run the project on any **Python IDE**
 
 ## Credits
-This project is built step-by-step by following **NeuralNine**'s LangGraph tutorial to help me familiar with the framework. Thank you for providing this tutorial!
+This project is built step-by-step following **NeuralNine**'s LangGraph tutorial to help me familiar with the framework. Thank you for providing this tutorial!
 
 source: [https://www.youtube.com/watch?v=E4l91XKQSgw](https://www.youtube.com/watch?v=9mLzD997JsU)
